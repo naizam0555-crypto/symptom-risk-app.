@@ -1,0 +1,4 @@
+# Requirements for AI Symptom Risk Assessment System
+# Install with: pip install -r requirements.txt
+
+streamlit>=1.28.0
